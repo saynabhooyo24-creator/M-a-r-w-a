@@ -1,0 +1,85 @@
+header {
+    margin: 0;
+    height: 10vh;
+    background: linear-gradient(-45deg, #af349f, #3acfaf, #261f50, #e070eb);
+    animation: bgAnimation 19s ease infinite;
+    background-size: 400% 900%;
+    position: fixed;
+    top: 0;     
+  left: 0;    
+  width: 100%;
+
+}
+
+@keyframes bgAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+
+}
+body {
+    margin: 0;
+    background: url("90.jpg");
+    background-size: 400px;
+    background-position: center;
+    animation: zoom 15s infinite alternate;
+    text-align: center;
+}
+
+@keyframes zoom {
+    from {
+        background-size: 100%;
+    }
+
+    to {
+        background-size: 120%;
+    }
+}
+
+
+*/
+main {
+    width: 808px;
+    height: 80px;
+   
+
+
+  
+    animation: move 10s linear infinite;
+}
+
+
+@keyframes move {
+    from {
+        transform: translateY(100vh);
+    }
+
+    to {
+        transform: translateY(-100vh);
+    }
+
+}*/
+header{
+    background-color: rgb( 82, 33, 62);
+    
+    color: aliceblue;
+  position: fixed; 
+  top: 0;     
+  left: 0;    
+  width: 100%;
+
+
+ 
+}
+
+
+
